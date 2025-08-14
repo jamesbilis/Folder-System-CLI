@@ -1,7 +1,7 @@
 # Folder System CLI (JSON + Disk Export)
 
 Interactive command‑line program to create a virtual folder tree, add files/folders, navigate, and export the structure to your disk.
-The original program logic is in `folder_system.py` (ported from your submission).
+The original program logic is in `folder_system.py`.
 
 ## Features
 - Add files and subfolders
